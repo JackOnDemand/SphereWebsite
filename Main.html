@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sphere Post Productions — boutique media, creative production, and visual storytelling."
+    />
+    <title>Sphere Post Productions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="#top" class="brand" aria-label="Sphere Post Productions home">
+          <span class="brand-mark">SP</span>
+          <span class="brand-text">Sphere Post Productions</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#about">About</a>
+          <a href="#work">Work</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1><span>Sphere</span> Post Productions</h1>
+            <p class="eyebrow accent">Editing → Sound Design → Mixing</p>
+          </div>
+        </div>
+      </section>
+<!-- 94f2be -->
+      <section class="film-statement" aria-label="Our approach">
+        <div class="container">
+          <p>You bring the footage.</p> 
+          <p>We bring the edit and the sound.</p> 
+          <p>Together, we shape it into a finished film.</p>
+        </div>
+      </section>
+
+      <section class="section services" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Post-production, in three stages</h2>
+            <p>
+              A clear, collaborative process from the first cut through the final mix.
+            </p>
+          </div>
+
+          <div class="service-carousel" id="service-carousel" role="region" aria-roledescription="carousel" aria-label="Post-production services">
+            <div class="service-viewport">
+              <div class="service-track">
+                <article class="service-slide service-slide--edit" role="group" aria-roledescription="slide" aria-label="1 of 3">
+                  <div class="service-slide-heading">
+                    <span class="service-step">01 / 03</span>
+                    <span class="service-duration">5 Days</span>
+                  </div>
+                  <h3>The Edit</h3>
+                  <ul>
+                    <li>Rough cut</li>
+                    <li>Basic Color Correction</li>
+                    <li>Title Card / End Credits</li>
+                    <li>Picture Lock</li>
+                    <li>2 Feedback Rounds</li>
+                  </ul>
+                </article>
+                <article class="service-slide service-slide--sound" role="group" aria-roledescription="slide" aria-label="2 of 3">
+                  <div class="service-slide-heading">
+                    <span class="service-step">02 / 03</span>
+                    <span class="service-duration">2 Days</span>
+                  </div>
+                  <h3>Sound Design</h3>
+                  <ul>
+                    <li>SFX</li>
+                    <li>Ambience</li>
+                    <li>1 Feedback Round</li>
+                  </ul>
+                </article>
+                <article class="service-slide service-slide--mixing" role="group" aria-roledescription="slide" aria-label="3 of 3">
+                  <div class="service-slide-heading">
+                    <span class="service-step">03 / 03</span>
+                    <span class="service-duration">2 Days</span>
+                  </div>
+                  <h3>Mixing</h3>
+                  <ul>
+                    <li>Dialogue and Effects leveling</li>
+                    <li>Commercially Standard Normalization</li>
+                    <li>1 Feedback Round</li>
+                  </ul>
+                </article>
+              </div>
+            </div>
+            <div class="service-carousel-controls">
+              <button class="carousel-arrow" type="button" data-service-prev aria-label="Previous service">&#8592;</button>
+              <div class="carousel-dots" aria-label="Choose a service">
+                <button class="carousel-dot" type="button" data-service-slide="0" aria-label="Show The Edit" aria-current="true"></button>
+                <button class="carousel-dot" type="button" data-service-slide="1" aria-label="Show Sound Design"></button>
+                <button class="carousel-dot" type="button" data-service-slide="2" aria-label="Show Mixing"></button>
+              </div>
+              <button class="carousel-arrow" type="button" data-service-next aria-label="Next service">&#8594;</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section extra-options" aria-labelledby="extra-options-title">
+        <div class="container">
+          <div class="section-heading">
+            <h2 id="extra-options-title">Extra Options</h2>
+              <p>
+              Normally we don't offer these, but if you like our style you can request them as add-ons to your project. 
+            </p>
+
+          </div>
+
+          <div class="extra-options-list">
+            <article class="extra-option">
+              <h3>Advanced Color Grading</h3>
+              <ul>
+                <li>Film / VHS Emulation</li>
+                <li>Stylistic Additions</li>
+              </ul>
+            </article>
+            <article class="extra-option">
+              <h3>Music</h3>
+              <ul>
+                <li>Composing</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Backup: original extra-options card layout
+          <div class="extra-options-grid">
+            <article class="extra-option-card">
+              <h3>Advanced Color Grading</h3>
+              <ol type="a">
+                <li>Film / VHS Emulation</li>
+                <li>Stylistic Additions</li>
+              </ol>
+            </article>
+            <article class="extra-option-card">
+              <h3>Music</h3>
+              <ol type="a">
+                <li>Composing</li>
+              </ol>
+            </article>
+          </div>
+          -->
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="container split-layout">
+          <div class="about-media">
+            <img
+              src="images/Sebas%20%26%20Jack.jpg"
+              alt="Sebas and Jack, the founders of Sphere Post Productions"
+            />
+          </div>
+
+          <div class="about-copy">
+            <p class="eyebrow accent">Who we are</p>
+            <h2>Creating Stories That Matter</h2>
+            <p>
+              Sphere Post Productions is a collaborative effort of two creative dudes with a lot of passion for storytelling. Together, they use their expertise to help creators and brands bring their stories to life.
+            </p>
+            <p>
+              <!--We handle every phase of production with attention to quality, clarity, and strategic intent so your message stands out in a crowded market.-->
+              We believe that films exist to make people feel, and editing is where those emotions are shaped into something powerful and alive.
+            </p>
+            <p>
+              We believe that sound is the soul of a film, and that a great mix can elevate a story to new heights. 
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section work" id="work">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow accent">Recent work</p>
+            <h2>Featured productions</h2>
+          </div>
+
+          <div class="work-grid">
+            <button
+              class="work-item tall"
+              type="button"
+              data-description="Add a short description of this campaign and the post-production work here."
+              data-video-src=""
+              aria-label="View Campaign visuals project"
+            >
+              <img src="images/work-1.jpg" alt="Creative installations" />
+              <span class="work-caption">Campaign visuals</span>
+            </button>
+            <button
+              class="work-item"
+              type="button"
+              data-description="Add a short description of this brand strategy project and the post-production work here."
+              data-video-src=""
+              aria-label="View Bonsai Plaza project"
+            >
+              <img src="images/Bonsai Poster.jpg" alt="Bonsai Plaza" />
+              <span class="work-caption">Bonsai Plaza</span>
+            </button>
+            <button
+              class="work-item"
+              type="button"
+              data-description="Add a short description of the production and creative work featured in this project here."
+              data-video-src=""
+              aria-label="View Hennie en de Hamer project"
+            >
+              <img src="images/Hennie en de Hamer Poster.jpg" alt="Hennie en de Hamer" />
+              <span class="work-caption">Hennie en de Hamer</span>
+            </button>
+            <button
+              class="work-item wide cinematic"
+              type="button"
+              data-description="Add a short description of this client story and the post-production work here."
+              data-video-src=""
+              aria-label="View Client storytelling project"
+            >
+              <img src="images/Waar Het Stil Wordt Poster.jpg" alt="Waar Het Stil Wordt" />
+              <span class="work-caption">Waar Het Stil Wordt</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="work-overlay"
+        id="work-overlay"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="work-detail-title"
+        aria-describedby="work-detail-description"
+        hidden
+      >
+        <button class="work-close" type="button" aria-label="Close project details">
+          <span aria-hidden="true">&times;</span>
+        </button>
+        <div class="work-detail">
+          <div class="work-detail-copy">
+            <p class="eyebrow accent">Featured project</p>
+            <h2 id="work-detail-title"></h2>
+            <p id="work-detail-description"></p>
+          </div>
+          <div class="work-detail-media">
+            <video class="work-video" controls playsinline preload="metadata" hidden></video>
+            <div class="work-video-placeholder" aria-live="polite">
+              <img class="work-video-poster" alt="" />
+              <p>Add a video path to this item's data-video-src attribute to show it here.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--section class="section pricing" id="pricing">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow accent">Pricing</p>
+            <h2>Flexible packages</h2>
+            <p>Choose the production approach that supports your goals.</p>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="price-card">
+              <h3>Starter</h3>
+              <div class="price">$799</div>
+              <ul>
+                <li>1 short-form video</li>
+                <li>Basic editing</li>
+                <li>2 revisions</li>
+                <li>Delivery in 7 days</li>
+              </ul>
+              <a href="#contact" class="button primary">Get started</a>
+            </article>
+
+            <article class="price-card featured">
+              <span class="badge">Popular</span>
+              <h3>Growth</h3>
+              <div class="price">$1,999</div>
+              <ul>
+                <li>2 branded videos</li>
+                <li>Creative direction</li>
+                <li>Unlimited revisions</li>
+                <li>Priority turnaround</li>
+              </ul>
+              <a href="#contact" class="button primary">Choose plan</a>
+            </article>
+
+            <article class="price-card">
+              <h3>Signature</h3>
+              <div class="price">$3,499</div>
+              <ul>
+                <li>Campaign package</li>
+                <li>Production management</li>
+                <li>Photo + video assets</li>
+                <li>Dedicated creative lead</li>
+              </ul>
+              <a href="#contact" class="button primary">Book now</a>
+            </article>
+          </div>
+        </div>
+      </section-->
+
+      <section class="section contact" id="contact">
+        <div class="container contact-shell">
+          <div class="contact-copy">
+            <p class="eyebrow accent">Contact us</p>
+            <h2>Let’s build your next story</h2>
+            <p>
+              Tell us about your project and we’ll help shape a creative direction that fits your goals, timeline and audience.
+            </p>
+            <address>
+              <strong>Sphere Post Productions</strong><br />
+              <!--12345 New York, Street 125<br />
+              United States, NY 94107<br />
+              <a href="tel:+1234567890">(123) 456-7890</a>
+            </address>-->
+          </div>
+
+          <form class="contact-form">
+            <input type="text" placeholder="Your name" aria-label="Your name" />
+            <input type="email" placeholder="Email address" aria-label="Email address" />
+            <input type="text" placeholder="Project type" aria-label="Project type" />
+            <textarea placeholder="Tell us about your project" rows="5" aria-label="Tell us about your project"></textarea>
+            <button type="submit" class="button primary">Send enquiry</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 Sphere Post Productions</p>
+        <div class="socials" aria-label="Social media links">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Twitter">x</a>
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
