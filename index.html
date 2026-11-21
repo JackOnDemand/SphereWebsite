@@ -204,7 +204,7 @@
           </div>
 
           <div class="work-grid">
-            <button
+            <!--button
               class="work-item tall"
               type="button"
               data-description="Add a short description of this campaign and the post-production work here."
@@ -213,36 +213,90 @@
             >
               <img src="images/work-1.jpg" alt="Creative installations" />
               <span class="work-caption">Campaign visuals</span>
-            </button>
+            </button-->
             <button
               class="work-item"
               type="button"
-              data-description="Add a short description of this brand strategy project and the post-production work here."
-              data-video-src=""
+              data-description="A rescue turns into a nightmare when two sisters are forced to play a sadistic game where the only way forward is through pain.
+              Some games are better left unplayed."
+              data-video-src="https://www.youtube.com/embed/EQUvswevkSw"
+              aria-label="View Zusjes project"
+            >
+              <img src="images/Zusjes.png" alt="Zusjes" />
+              <span class="work-caption">Zusjes - Trailer</span>
+            </button>
+
+            <button
+              class="work-item"
+              type="button"
+              data-description="In a world that never stops, a bonsai tree invites us to pause.
+              A quiet escape from the rush. A moment suspended in time. A reminder that life is about growing slowly towards something.
+              Bring home a bonsai. Give yourself permission to slow down and find beauty in the present.
+              Sometimes, the smallest things remind us of what truly matters."
+              data-video-src="https://www.youtube.com/embed/11Ghp5dIXqY"
               aria-label="View Bonsai Plaza project"
             >
               <img src="images/Bonsai Poster.jpg" alt="Bonsai Plaza" />
               <span class="work-caption">Bonsai Plaza</span>
             </button>
+
             <button
               class="work-item"
               type="button"
               data-description="Add a short description of the production and creative work featured in this project here."
               data-video-src=""
-              aria-label="View Hennie en de Hamer project"
+              aria-label="View Henny en de Hamer project"
             >
-              <img src="images/Hennie en de Hamer Poster.jpg" alt="Hennie en de Hamer" />
-              <span class="work-caption">Hennie en de Hamer</span>
+              <img src="images/Henny en de Hamer Poster.jpg" alt="Henny en de Hamer" />
+              <span class="work-caption">Henny en de Hamer</span>
             </button>
+
             <button
               class="work-item wide cinematic"
               type="button"
-              data-description="Add a short description of this client story and the post-production work here."
-              data-video-src=""
-              aria-label="View Client storytelling project"
+              data-description="For these people, surfing is a way to find themselves. How is it possible that such a part of nature, which can also be quite dangerous, still brings a certain calm to people?"
+              data-video-src="https://www.youtube.com/embed/Amu9MWCZcN8?start=190"
+              aria-label="View Waar Het Stil Wordt project"
             >
               <img src="images/Waar Het Stil Wordt Poster.jpg" alt="Waar Het Stil Wordt" />
               <span class="work-caption">Waar Het Stil Wordt</span>
+            </button>
+
+            <button
+              class="work-item"
+              type="button"
+              data-description="We sometimes forget the importance of seeing clearly, and protecting our vision starts with the choices we make every day.
+              Look away. Take a break. Step outside. Embrace healthy habits like the 20-20-2 rule: every 20 minutes, look at something 20 feet away for 20 seconds, and spend at least 2 hours outdoors each day.
+              Because caring for your eyes today means seeing more of tomorrow."
+              data-video-src="https://www.youtube.com/embed/1cT8qVi8URo"
+              aria-label="View Myopie project"
+            >
+              <img src="images/Myopie2.png" alt="Myopie" />
+              <span class="work-caption">Myopie - Een Korte Film voor Ooggezondheid</span>
+            </button>
+
+            <button
+              class="work-item"
+              type="button"
+              data-description="A new game enters the arena. Chess joins the world of esports as Team Liquid opens the board to a new generation of competitors.
+              Different games. Same battlefield. One thing has always united them: the drive to outthink and outperform.
+              The board is set. The game is on. Welcome to chess esports."
+              data-video-src="https://www.youtube.com/embed/s78Di3j6gio"
+              aria-label="View Team Liquid project"
+            >
+              <img src="images/Team Liquid.png" alt="Team Liquid" />
+              <span class="work-caption">Chess Enters eSports - Welcome to Team Liquid</span>
+            </button>
+
+            <button
+              class="work-item wide cinematic"
+              type="button"
+              data-description="Imagine convincing yourself you're hallucinating. How far could your own mind take you?"
+              data-video-src="https://www.youtube.com/embed/iOYmS9J1B6A"
+              aria-label="View Geestesziekte project"
+            >
+              <img src="images/Geestesziekte.png" alt="Geestesziekte" />
+              <span class="work-caption">Geestesziekte</span>
             </button>
           </div>
         </div>
@@ -267,7 +321,14 @@
             <p id="work-detail-description"></p>
           </div>
           <div class="work-detail-media">
-            <video class="work-video" controls playsinline preload="metadata" hidden></video>
+            <iframe
+              class="work-video"
+              title=""
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+              referrerpolicy="strict-origin-when-cross-origin"
+              hidden
+            ></iframe>
             <div class="work-video-placeholder" aria-live="polite">
               <img class="work-video-poster" alt="" />
               <p>Add a video path to this item's data-video-src attribute to show it here.</p>

@@ -81,9 +81,8 @@ if (
   const closeWork = () => {
     workOverlay.hidden = true;
     document.body.classList.remove('work-open');
-    workVideo.pause();
     workVideo.removeAttribute('src');
-    workVideo.load();
+    workVideo.title = '';
     workTrigger?.focus();
     workTrigger = null;
   };
@@ -104,6 +103,7 @@ if (
 
       if (item.dataset.videoSrc) {
         workVideo.src = item.dataset.videoSrc;
+        workVideo.title = `${title} video`;
         workVideo.hidden = false;
         workVideoPlaceholder.hidden = true;
       } else {

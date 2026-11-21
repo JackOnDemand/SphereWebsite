@@ -940,7 +940,7 @@ main > section::before,
 
 .work-video {
   display: block;
-  object-fit: contain;
+  border: 0;
   background: #000;
 }
 
