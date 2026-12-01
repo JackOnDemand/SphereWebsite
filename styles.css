@@ -134,7 +134,7 @@ textarea {
   right: 0;
   left: 0;
   z-index: 20;
-  background: rgba(67, 67, 74, 0.32);
+  background: rgba(130, 204, 253, 0.3);
   backdrop-filter: blur(4px);
   border-bottom: 1px solid var(--line);
   transition: transform 0.25s ease;
@@ -240,8 +240,9 @@ textarea {
   place-items: center;
   background:
     linear-gradient(180deg, transparent 70%, var(--forest-base) 100%),
-    linear-gradient(90deg, rgba(0, 0, 0, 0.911), rgba(0, 0, 0, 0.944)),
-    url("") center/cover no-repeat;
+    linear-gradient(90deg, rgba(0, 0, 0, 0.721), rgba(0, 0, 0, 0.864)),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.08)),
+    url("images/Metro.jpeg") center/cover no-repeat;
 }
 
 .hero-inner {
@@ -327,6 +328,35 @@ textarea {
   font-weight: 600;
   line-height: 1.0;
   letter-spacing: -0.035em;
+}
+
+.showreel {
+  background: var(--forest-base);
+  color: #fff;
+  padding-top: 6px;
+}
+
+.showreel .section-heading {
+  margin-bottom: 6px;
+}
+
+.showreel .section-heading h2 {
+  margin-bottom: 0;
+  color: #f4f6ef;
+}
+
+.showreel .eyebrow {
+  color: var(--primary);
+}
+
+.showreel-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 18px;
+  background: #000;
+  box-shadow: var(--shadow);
 }
 
 .button {
@@ -644,7 +674,7 @@ main > section::before,
   width: 10px;
   height: 10px;
   padding: 0;
-  border: 1;
+  border: 1px solid var(--secondary);
   border-radius: 50%;
   background: rgba(25, 61, 50, 0.3);
   cursor: pointer;
@@ -1085,6 +1115,15 @@ body.work-open {
 }
 
 .contact {
+  --contact-eyebrow-color: #0d4140;
+  --contact-heading-color: var(--primary-dark);
+  --contact-description-color: #dbdbdb;
+  --contact-address-color: var(--text);
+  --contact-link-color: var(--primary-dark);
+  --contact-field-text-color: var(--text);
+  --contact-placeholder-color: var(--muted);
+  --contact-button-text-color: #fff;
+
   background: var(--forest-edge-fade),
     radial-gradient(
       ellipse at 85% 15%,
@@ -1101,14 +1140,26 @@ body.work-open {
   color: white;
 }
 
+.contact .eyebrow.accent {
+  color: var(--contact-eyebrow-color);
+}
+
+.contact-copy h2 {
+  color: var(--contact-heading-color);
+}
+
 .contact-shell {
-  background: rgba(255, 255, 255, 0.7);
+  background: rgba(197, 235, 253, 0.425);
   border: 1px solid rgba(32, 32, 32, 0.05);
   border-radius: 30px;
   padding: 34px;
   display: grid;
   grid-template-columns: 0.9fr 1.1fr;
   box-shadow: var(--shadow);
+}
+
+.contact-copy > p:not(.eyebrow) {
+  color: var(--contact-description-color);
 }
 
 .contact-copy {
@@ -1119,11 +1170,11 @@ body.work-open {
   margin-top: 18px;
   font-style: normal;
   line-height: 1.8;
-  color: var(--text);
+  color: var(--contact-address-color);
 }
 
 .contact-copy a {
-  color: var(--primary-dark);
+  color: var(--contact-link-color);
   font-weight: 700;
 }
 
@@ -1138,8 +1189,19 @@ body.work-open {
   padding: 14px 16px;
   border: 1px solid rgba(32, 32, 32, 0.12);
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.329);
+  color: var(--contact-field-text-color);
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: var(--contact-placeholder-color);
+}
+
+.contact-form .button.primary {
+  background: var(--primary-dark);
+  color: var(--contact-button-text-color);
 }
 
 .contact-form input:focus,
@@ -1274,6 +1336,10 @@ body.work-open {
 
   .section {
     padding: 80px 0;
+  }
+
+  .showreel {
+    padding-top: 16px;
   }
 
   .hero-copy h1 {

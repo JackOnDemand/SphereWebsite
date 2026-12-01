@@ -2,30 +2,69 @@ const navToggle = document.querySelector('.nav-toggle');
 const navLinks = document.querySelector('.nav-links');
 
 const siteHeader = document.querySelector('.site-header');
+const hero = document.querySelector('.hero');
 
-if (siteHeader && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+if (siteHeader && hero && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
   let pointerY = window.innerHeight;
-  const revealZone = parseFloat(getComputedStyle(document.documentElement).fontSize) * 2;
+  let headerHideTimeout;
+  const revealZone = 64;
+  let heroIdleExpired = false;
+
+  const isHeroVisible = () => hero.getBoundingClientRect().bottom > 0;
 
   const updateHeaderVisibility = () => {
+    const heroVisible = isHeroVisible();
     const shouldShow =
-      window.scrollY === 0 ||
-      pointerY <= 64 ||
+      pointerY <= revealZone ||
       siteHeader.matches(':hover') ||
-      siteHeader.contains(document.activeElement);
+      siteHeader.contains(document.activeElement) ||
+      (heroVisible && !heroIdleExpired) ||
+      (!heroVisible && window.scrollY === 0);
 
     siteHeader.classList.toggle('is-hidden', !shouldShow);
+  };
+
+  const stopHeroHide = () => {
+    window.clearTimeout(headerHideTimeout);
+  };
+
+  const scheduleHeroHide = () => {
+    stopHeroHide();
+    headerHideTimeout = window.setTimeout(() => {
+      if (siteHeader.matches(':hover') || siteHeader.contains(document.activeElement)) {
+        return;
+      }
+
+      heroIdleExpired = true;
+      updateHeaderVisibility();
+    }, 3000);
   };
 
   window.addEventListener('scroll', updateHeaderVisibility, { passive: true });
   document.addEventListener('mousemove', (event) => {
     pointerY = event.clientY;
+
+    if (isHeroVisible() && pointerY <= revealZone) {
+      heroIdleExpired = false;
+      scheduleHeroHide();
+    }
+
     updateHeaderVisibility();
   });
-  siteHeader.addEventListener('focusin', updateHeaderVisibility);
-  siteHeader.addEventListener('focusout', () => {
-    requestAnimationFrame(updateHeaderVisibility);
+  siteHeader.addEventListener('mouseenter', stopHeroHide);
+  siteHeader.addEventListener('mouseleave', scheduleHeroHide);
+  siteHeader.addEventListener('focusin', () => {
+    stopHeroHide();
+    updateHeaderVisibility();
   });
+  siteHeader.addEventListener('focusout', () => {
+    requestAnimationFrame(() => {
+      updateHeaderVisibility();
+      scheduleHeroHide();
+    });
+  });
+
+  scheduleHeroHide();
 }
 
 if (navToggle && navLinks) {
